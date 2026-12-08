@@ -32,7 +32,8 @@ public class FishingBar : MonoBehaviour
             }
         }
 
-        if (Mathf.Abs(_fishBar.transform.position.y - transform.position.y) < 0.15)
+        float _sizeDifference = Mathf.Abs(_fishBar.GetComponent<SpriteRenderer>().size.y*_fishBar.transform.localScale.y - GetComponent<SpriteRenderer>().size.y* transform.localScale.y) / 2;
+        if (Mathf.Abs(_fishBar.transform.position.y - transform.position.y) < _sizeDifference)
         {
             if (_timeOnFish < 1)
             {
