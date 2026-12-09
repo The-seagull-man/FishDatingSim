@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fd4fd9be14522f47a60040a8dd1d597, type: 3}
+  m_Name: Money
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  unlocked: 0
+  name: Money
+  ID: money
+  icon: {fileID: 3886443268029631212, guid: e0b85f47f13e88249a8344b7ab71dc39, type: 3}
