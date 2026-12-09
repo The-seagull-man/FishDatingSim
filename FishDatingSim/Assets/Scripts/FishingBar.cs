@@ -37,12 +37,12 @@ public class FishingBar : MonoBehaviour
         {
             if (_timeOnFish < 1)
             {
-                _timeOnFish += 0.001f;
+                _timeOnFish += _fishTimeIncreaseSpeed;
             }
         }
         else if (_timeOnFish > 0)
         {
-            _timeOnFish -= 0.001f;
+            _timeOnFish -= _fishTimeDecreaseSpeed;
         }
         else
         {

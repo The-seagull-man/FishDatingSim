@@ -484,8 +484,8 @@ Transform:
   m_GameObject: {fileID: 500907497}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3, y: 0.48, z: 0}
-  m_LocalScale: {x: 0.3969, y: 1, z: 1}
+  m_LocalPosition: {x: -3, y: 0.2506, z: 0}
+  m_LocalScale: {x: 0.3969, y: 0.5412, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -575,10 +575,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce8ade0a9956aff4398f190ccfa6f32b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishMovement
-  _speed: 4
-  _directionChangeChance: 20
-  _standStillChance: 10
-  _timer: 2
+  _speed: 0
+  _directionChangeChance: 0
+  _standStillChance: 0
   _currentTime: 0
 --- !u!1 &750938358
 GameObject:
@@ -811,8 +810,8 @@ MonoBehaviour:
   _hookCollider: {fileID: 1366052592}
   _fishTimeBar: {fileID: 750938358}
   _timeOnFish: 0
-  _fishTimeIncreaseSpeed: 0
-  _fishTimeDecreaseSpeed: 0
+  _fishTimeIncreaseSpeed: 0.0012
+  _fishTimeDecreaseSpeed: 0.001
 --- !u!61 &1366052592
 BoxCollider2D:
   m_ObjectHideFlags: 0
