@@ -823,8 +823,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Inventory
   heldItems: []
   allItems:
-  - {fileID: 11400000, guid: b9d3a90149632da4e9d23da712e89d59, type: 2}
   - {fileID: 11400000, guid: d5977a5d99fa3604fbca5a9e035e9543, type: 2}
+  - {fileID: 11400000, guid: b9d3a90149632da4e9d23da712e89d59, type: 2}
   - {fileID: 11400000, guid: d692f7488a4219143ad9573b8de0b950, type: 2}
   - {fileID: 11400000, guid: b982dae76635f3345a6de633dd8e8feb, type: 2}
   - {fileID: 11400000, guid: 7d44726ad4c2a664abddf31bfae1be4d, type: 2}
