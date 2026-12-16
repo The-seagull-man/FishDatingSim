@@ -10,6 +10,7 @@ public class FishMovement : MonoBehaviour
     [SerializeField] private float _standStillChance; // in percent
     private float _timer = 0; // how often to check the chance to do something else - Jeg tror det er bedst hvis det er på 0 men der er mulighed for at ændre det
     [SerializeField] private float _currentTime;
+    [SerializeField] LineRenderer _lineRenderer;
 
     enum HardDifficulty
     { 
@@ -76,12 +77,15 @@ public class FishMovement : MonoBehaviour
             else StopCoroutine("MoveFish");
             _currentTime = 0;
         }
+        _lineRenderer.SetPosition(1, new Vector3(transform.position.y, 0, 0));
+
     }
     void MoveFish()
     {
         _rb.AddForceY(_speed);
-    }
 
+    }
+    
     void ChangeDirection()
     {
         _speed *= -1;

@@ -15,6 +15,7 @@ public class FishingBar : MonoBehaviour
     public float _timeOnFish;
     [SerializeField] float _fishTimeIncreaseSpeed;
     [SerializeField] float _fishTimeDecreaseSpeed;
+
     void Start()
     {
      _rb = GetComponent<Rigidbody2D>();
@@ -23,6 +24,7 @@ public class FishingBar : MonoBehaviour
 
     void FixedUpdate()
     {
+        
         if (Mouse.current.leftButton.isPressed)
         {
             if (_rb.linearVelocityY < _maxMomentum)
